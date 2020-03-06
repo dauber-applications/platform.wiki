@@ -14,6 +14,11 @@ Within the new job wizard:
 
 How do I turn off LoadScan for a job?
 ---
+- On Job Details, select the "Settings" dropdown
+- Choose "Edit LoadScan"
+- Unselect any or all scanner ids that you do not wish to use
+- Select "Finish" to save
+
 
 How are loads updated with LoadScan data?
 ---
