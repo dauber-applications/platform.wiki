@@ -24,5 +24,6 @@ How can SiteOperators setup LoadScan on their sites?
 What do driver's see in the Dauber Driver App?
 ---
 
-How do I know that one of my jobs has LoadScan integration turned on/off?
+How do I know that one of my jobs has LoadScan integration turned on?
 ---
+- On the Job Details page, in the "Settings" dropdown, there is an option to "Edit LoadScan" if LoadScan is enabled for a job.
