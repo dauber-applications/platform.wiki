@@ -31,13 +31,13 @@ Why is my LoadScan integration not working for a specific truck?
 
 Can SiteOperators setup LoadScan on their sites?
 ---
-At the moment, LoadScan can be specified within the new job wizard but not yet setup by SiteOperators on a per site basis except within that wizard.
+- At the moment, LoadScan can be specified within the new job wizard but not yet setup by SiteOperators on a per site basis except within that wizard.
 
 
 
 What do driver's see in the Dauber Driver App?
 ---
-On the enter ticket information screen, driver's will be informed that the job is using LoadScan.  The driver can enter in ticket information manually in the case of the LoadScanner not functioning properly. 
+- On the enter ticket information screen, driver's will be informed that the job is using LoadScan.  The driver can enter in ticket information manually in the case of the LoadScanner not functioning properly. 
 
 
 
