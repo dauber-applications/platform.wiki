@@ -1,8 +1,16 @@
-How do I add LoadScan integration?
+How do I start using LoadScan in Dauber?
 ---
+- Enable and setup MyScanner Cloud Service within LoadScan so that data from LoadScan will be able to be communicated to Dauber.
+- Provide your Dauber representative with your LoadScan token.  They will add that token to your account which will enable the integration.
+
 
 How do I add LoadScan for a job?
 ---
+Within the new job wizard:
+- Mark that the ticket number is required.
+- Select "Yes" for the option "Is LoadScan used on this job?"
+- Select or add the scanner ids used at the pickup site location.
+
 
 How do I turn off LoadScan for a job?
 ---
