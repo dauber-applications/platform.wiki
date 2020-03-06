@@ -8,8 +8,6 @@ When can a load be diverted?
 - Load must have been marked as picked up
 - Load cannot yet be marked as dropped off
 
-
-
 Who can divert a load?
 ---
 - A load is diverted from the Dauber Portal by a User that has any of the user roles ("FleetAdmin","FleetDispatcher","OrderManager") and belongs in the origin fleet of the job or has the job assigned to their fleet.
