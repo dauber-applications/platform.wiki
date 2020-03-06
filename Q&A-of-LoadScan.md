@@ -28,12 +28,9 @@ Why is my LoadScan integration not working for a specific truck?
 ---
 - The most likely cause of LoadScan not working properly is that the truck name or truck license doesn't match within Dauber and that the data needs to be corrected in one of the systems.
 
-
 Can SiteOperators setup LoadScan on their sites?
 ---
 - At the moment, LoadScan can be specified within the new job wizard but not yet setup by SiteOperators on a per site basis except within that wizard.
-
-
 
 What do driver's see in the Dauber Driver App?
 ---
