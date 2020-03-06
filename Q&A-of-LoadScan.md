@@ -19,10 +19,14 @@ How do I turn off LoadScan for a job?
 - Unselect any or all scanner ids that you do not wish to use
 - Select "Finish" to save
 
-
 How are loads updated with LoadScan data?
 ---
+- When LoadScan scans the amount of loaded material for load, that information is pulled into Dauber.
+- Either the truck name or truck license within LoadScan must match with Dauber for the LoadScan integration to function.
 
+Why is my LoadScan integration not working for a specific truck?
+---
+- The most likely cause of LoadScan not working properly is that the truck name or truck license doesn't match within Dauber and that the data needs to be corrected in one of the systems.
 
 
 Can SiteOperators setup LoadScan on their sites?
