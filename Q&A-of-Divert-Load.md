@@ -1,6 +1,6 @@
 What is a diverted load?
 ---
-A diverted load is a load that has picked up from the pickup location of one job but should be unloaded at the drop-off location of another Job.
+A diverted load is a load that has picked up from the pickup location of one job but should be unloaded at the drop-off location of another job.
 
 When can a load be diverted?
 ---
