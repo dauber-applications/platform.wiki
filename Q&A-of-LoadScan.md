@@ -6,7 +6,7 @@ How do I start using LoadScan in Dauber?
 
 How do I add LoadScan for a job?
 ---
-Within the new job wizard:
+Within the job creation wizard:
 - Mark that the ticket number is required.
 - Select "Yes" for the option "Is LoadScan used on this job?"
 - Select or add the scanner ids used at the pickup site location.
