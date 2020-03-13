@@ -31,6 +31,11 @@ What happens when I reject?
 - Load will be updated to not count as quantity imported / exported on the Site Operator Materials report
 - A notification of the rejection is added to the fleet notifications
 
+What happens if I reject a load and then later approve it?
+---
+- Load will switch from Rejected to Approved
+- A notification that a rejected load has been switched to approved is sent to the fleet notifications
+
 What happens if I don't approve or reject?
 ---
 - Load will show as Pending on Ticket PDF Report
@@ -42,3 +47,4 @@ How do I know there are loads requiring my approval?
 - Jobs show a status indicator on Dispatch that they have a load pending approval (SiteOperators and Fleets)
 - Jobs on Job Details show a status indicator that they are pending approval (SiteOperators and Fleets)
 - Separate page that shows the list of pending approvals with a SiteOperator view and a Fleet view (page in design)
+
