@@ -1,20 +1,20 @@
 How do I setup approval for a job?
 ---
 - The Site Operator Settings page allows for defaulting jobs to require site operator approval.  Contact your Dauber representative to have this feature turned on.
-- The creator of the job can also set the job as requiring or not requiring Site Operator approval when the job is created in the job wizard.
+- The creator of the job can also set the job as requiring or not requiring site operator approval when the job is created in the job wizard.
 - The originating fleet of the job can turn on Site Operator approval for a job at any time.  
 - The Site Operator can turn on / off approval for a job at any time.
 
 
 Who can approve loads for a Job?
 ----
-- Export: Site Operator of pickup site / customer site operator
-- Import:  Site Operator of drop off site / provider site operator
+- Export: Site operator of pickup site / customer site operator
+- Import:  Site operator of drop off site / provider site operator
 - Hourly: For Check-in site / Site Operator
 
 How can a Site Operator approve?
 ----
-- Site Operator must be logged in with their own account and reviewing job details for a job that needs approval
+- Site operator must be logged in with their own account and reviewing job details for a job that needs approval
 - Job must have them setup as the correct Site Operator
 
 What happens when I approve?
