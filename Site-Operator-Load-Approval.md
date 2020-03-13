@@ -14,13 +14,13 @@ How do I setup approval for a job?
 - The site operator can turn on / off approval for a job at any time.
 
 
-Who can approve loads for a Job?
+Who can approve loads for a job?
 ----
 - Export: Site operator of pickup site / customer site operator
 - Import:  Site operator of drop off site / provider site operator
 - Hourly: For Check-in site's site operator
 
-How can a Site Operator approve?
+How can a site operator approve?
 ----
 - Site operator must be logged in with their own account and reviewing job details for a job that needs approval
 - Job must have them setup as the correct Site Operator
