@@ -19,7 +19,7 @@ Who can approve loads for a Job?
 ----
 - Export: Site operator of pickup site / customer site operator
 - Import:  Site operator of drop off site / provider site operator
-- Hourly: For Check-in site / Site Operator
+- Hourly: For Check-in site's site operator
 
 How can a Site Operator approve?
 ----
