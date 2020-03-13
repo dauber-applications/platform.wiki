@@ -1,6 +1,6 @@
 When will this feature become available?
 ---
-- With the concern for the health and safety of our customers regarding the coronavirus, we have immediately begun work on this feature.  Though we don't yet have an eta for it to be available to customers, we will be delivering it as soon as possible. 
+- Though we don't yet have an eta for it to be available to customers, we will be delivering it as soon as possible. 
 
 
 What is site operator load approval?
