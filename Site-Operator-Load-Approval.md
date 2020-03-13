@@ -1,11 +1,10 @@
-When will this feature become available?
----
-- Though we don't yet have an eta for it to be available to customers, we will be delivering it as soon as possible.  This Q&A document is in progress and will continue to be updated as the feature is being completed.
-
-
 What is site operator load approval?
 ----
 - This allows for site operators to approve or reject a pending or completed load on Dauber Dispatch and is meant to allow for an approval process of loads without needing an onsite signature. 
+
+When will this feature become available?
+---
+- Though we don't yet have an eta for it to be available to customers, we will be delivering it as soon as possible.  This Q&A document is in progress and will continue to be updated as the feature is being completed.
 
 How do I setup approval for a job?
 ---
