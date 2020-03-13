@@ -1,3 +1,12 @@
+When will this feature become available?
+---
+- With the concern for the health and safety of our customers regarding the coronavirus, we have immediately begun work on this feature.  Though we don't yet have an eta for it to be available to customers, we will be delivering it as soon as possible. 
+
+
+What is site operator load approval?
+----
+- This allows for site operators to approve or reject a pending or completed load on Dauber Dispatch and is meant to allow for an approval process of loads without needing an onsite signature. 
+
 How do I setup approval for a job?
 ---
 - The Site Operator Settings page allows for defaulting jobs to require site operator approval.  Contact your Dauber representative to have this feature turned on.
