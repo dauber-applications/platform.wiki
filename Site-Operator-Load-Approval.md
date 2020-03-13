@@ -1,6 +1,6 @@
 When will this feature become available?
 ---
-- Though we don't yet have an eta for it to be available to customers, we will be delivering it as soon as possible. 
+- Though we don't yet have an eta for it to be available to customers, we will be delivering it as soon as possible.  This Q&A document is in progress and will continue to be updated as the feature is being completed.
 
 
 What is site operator load approval?
@@ -12,7 +12,7 @@ How do I setup approval for a job?
 - The Site Operator Settings page allows for defaulting jobs to require site operator approval.  Contact your Dauber representative to have this feature turned on.
 - The creator of the job can also set the job as requiring or not requiring site operator approval when the job is created in the job wizard.
 - The originating fleet of the job can turn on Site Operator approval for a job at any time.  
-- The Site Operator can turn on / off approval for a job at any time.
+- The site operator can turn on / off approval for a job at any time.
 
 
 Who can approve loads for a Job?
