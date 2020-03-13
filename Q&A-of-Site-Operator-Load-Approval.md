@@ -41,4 +41,4 @@ How do I know there are loads requiring my approval?
 - Jobs are loaded to dispatch that require approval and have at least one load  pending approval (SiteOperators and Fleets)
 - Jobs show a status indicator on Dispatch that they have a load pending approval (SiteOperators and Fleets)
 - Jobs on Job Details show a status indicator that they are pending approval (SiteOperators and Fleets)
-- Separate page that shows the list of pending approvals with a SiteOperator view and a Fleet view (what does that page look like?)
+- Separate page that shows the list of pending approvals with a SiteOperator view and a Fleet view (page under design)
