@@ -16,8 +16,8 @@ How do I setup approval for a job?
 
 Who can approve loads for a job?
 ----
-- Export: Site operator of pickup site / customer site operator
-- Import:  Site operator of drop off site / provider site operator
+- Export: Site operator of pickup site
+- Import:  Site operator of drop off site
 - Hourly: For Check-in site's site operator
 
 How can a site operator approve?
@@ -33,7 +33,7 @@ What happens when I approve?
 What happens when I reject?
 ----
 - Load will not count towards the total completed for the job
-- Load will show up as Rejected on the Ticket CSV report
+- Load will not show up on the Ticket CSV report
 - Load will not show up on the Ticket PDF report
 - Load will show as rejected on the site
 - Load will be updated to not count as quantity imported / exported on the Site Operator Materials report
@@ -54,5 +54,11 @@ How do I know there are loads requiring my approval?
 - Jobs are loaded to dispatch that require approval and have at least one load  pending approval (SiteOperators and Fleets)
 - Jobs show a status indicator on Dispatch that they have a load pending approval (SiteOperators and Fleets)
 - Jobs on Job Details show a status indicator that they are pending approval (SiteOperators and Fleets)
-- Separate page that shows the list of pending approvals with a SiteOperator view and a Fleet view (page in design for stage 2 of this feature)
+
+How does Closing a job work with the new approval process?
+----
+- Jobs cannot be moved to a Closed status if they require approval and the Site Operator hasn't either approved or rejected all loads that need action.
+- If a Site Operator approves the last load needing approval for a job and it is set to auto close, the job will auto close.
+- If a Site Operator rejects the last load needing approval for a job it will remain open until manually closed.
+
 
