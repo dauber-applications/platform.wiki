@@ -27,8 +27,8 @@ How can a site operator approve?
 
 What happens when I approve?
 ----
-- Load will show as Approved on the Ticket CSV report
-- Load will show as Approved on the Ticket PDF report
+- Load will indicate the name of the approver on the Ticket CSV report
+- If no signator, load will indicate the name of the approver on the Ticket PDF report
 
 What happens when I reject?
 ----
