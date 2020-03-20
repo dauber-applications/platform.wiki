@@ -1,10 +1,10 @@
 What is Touchless Ticket Approval?
 ----
-- This feature will allow for site operators to approve or reject a completed load on Dauber Dispatch and is meant to allow for an approval process of loads without needing an onsite signature. 
+- This feature allows for site operators to approve or reject a completed load on Dauber Dispatch and is meant to allow for an approval process of loads without needing an onsite signature. 
 
 When will this feature become available?
 ---
-- This feature becomes available on 3/20/20 after 4:30pm CST.
+- This feature became available on 3/20/20 after 4:30pm CST.
 
 How do I setup approval for a job?
 ---
