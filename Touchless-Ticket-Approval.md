@@ -1,4 +1,4 @@
-What is Touchless Ticket Approval approval?
+What is Touchless Ticket Approval?
 ----
 - This feature will allow for site operators to approve or reject a completed load on Dauber Dispatch and is meant to allow for an approval process of loads without needing an onsite signature. 
 
