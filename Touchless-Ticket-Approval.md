@@ -4,7 +4,7 @@ What is Touchless Ticket Approval?
 
 When will this feature become available?
 ---
-- This feature became available on 3/20/20 after 4:30pm CST.
+- This feature became available on 3/20/20 at 4:30pm CST.
 
 How do I setup approval for a job?
 ---
