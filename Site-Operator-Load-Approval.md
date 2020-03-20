@@ -4,7 +4,7 @@ What is site operator load approval?
 
 When will this feature become available?
 ---
-- Though we don't yet have an eta for it to be available to customers, we will be delivering it as soon as possible.  This Q&A document is in progress and will continue to be updated as the feature is being completed.
+- This feature will become available on 3/20/20 after 4:30pm CST.
 
 How do I setup approval for a job?
 ---
