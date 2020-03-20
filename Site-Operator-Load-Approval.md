@@ -1,6 +1,6 @@
 What is site operator load approval?
 ----
-- This feature will allow for site operators to approve or reject a pending or completed load on Dauber Dispatch and is meant to allow for an approval process of loads without needing an onsite signature. 
+- This feature will allow for site operators to approve or reject a completed load on Dauber Dispatch and is meant to allow for an approval process of loads without needing an onsite signature. 
 
 When will this feature become available?
 ---
