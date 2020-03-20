@@ -55,7 +55,7 @@ How do I know there are loads requiring my approval?
 - Jobs show a status indicator on Dispatch that they have a load pending approval (SiteOperators and Fleets)
 - Jobs on Job Details show a status indicator that they are pending approval (SiteOperators and Fleets)
 
-How does Closing a job work with the new approval process?
+How does closing a job work with the new approval process?
 ----
 - Jobs cannot be moved to a Closed status if they require approval and the Site Operator hasn't either approved or rejected all loads that need action.
 - If a Site Operator approves the last load needing approval for a job and it is set to auto close, the job will auto close.
