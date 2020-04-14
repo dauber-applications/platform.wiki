@@ -11,6 +11,7 @@ Within the job creation wizard:
 - Select "Yes" for the option "Is LoadScan used on this job?"
 - Select or add the scanner ids used at the pickup site location.
 
+<img alt="New Job Options" src="https://dauberpublic.blob.core.windows.net/wiki/loadscan/wizard.jpg" width="500" />
 
 How do I turn off LoadScan for a job?
 ---
@@ -18,6 +19,8 @@ How do I turn off LoadScan for a job?
 - Choose "Edit LoadScan"
 - Unselect any or all scanner ids that you do not wish to use
 - Select "Finish" to save
+
+![Edit LoadScan](https://dauberpublic.blob.core.windows.net/wiki/loadscan/edit-job.jpg)
 
 How are loads updated with LoadScan data?
 ---
@@ -36,7 +39,7 @@ What do drivers see in the Dauber Driver App?
 ---
 - On the enter ticket information screen, driver's will be informed that the job is using LoadScan.  The driver can enter in ticket information manually in the case of the LoadScanner not functioning properly. 
 
-
+<img alt="Dauber Driver" src="https://dauberpublic.blob.core.windows.net/wiki/loadscan/app.png" width="300" />
 
 How do I know that one of my jobs has LoadScan integration turned on?
 ---
