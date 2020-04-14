@@ -44,3 +44,5 @@ What do drivers see in the Dauber Driver App?
 How do I know that one of my jobs has LoadScan integration turned on?
 ---
 - On the Job Details page, in the "Settings" dropdown, there is an option to "Edit LoadScan" if LoadScan is enabled for a job.
+
+<img alt="LoadScan turned on" src="https://dauberpublic.blob.core.windows.net/wiki/loadscan/using-loadscan.jpg" width="400" />
