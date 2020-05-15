@@ -1,6 +1,5 @@
 How do I export to QuickBooks?
 ----
-- This feature allows for site operators to approve or reject a completed load on Dauber Dispatch and is meant to allow for an approval process of loads without needing an onsite signature. 
 - There are two ways to export to QuickBooks
    - Exporting a single job
        - Open the job details page for the job you wish to export an invoice for.
