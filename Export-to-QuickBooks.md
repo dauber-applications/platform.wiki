@@ -24,7 +24,7 @@ When I import, I see the message 'NOTE: There are a number of loads without bill
 - Perform this update for all jobs that have missing rate information on the invoice export file.
 - Follow the 'How do I export to QuickBooks?' guide to import the corrected invoices.
 
-What if I the loads on a job change after an export?
+What if the loads on a job change after an export?
 ---
 - QuickBooks CSV import duplicate any previous invoices on a new import.
 - Before importing an invoice, delete the existing invoice in QuickBooks.
