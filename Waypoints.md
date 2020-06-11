@@ -20,7 +20,5 @@ Job Details View
 Dauber Drive Mobile View
 ----
 
-This feature is not yet available until drivers have updated to the upcoming 1.10.62 mobile app version.
-
 <img alt="Mobile" src="https://dauberpublic.blob.core.windows.net/wiki/waypoints/mobile.jpg" height="400" />
 
