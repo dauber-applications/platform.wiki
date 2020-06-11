@@ -32,3 +32,10 @@ Dauber Driver Mobile View
 
 - After a site has been updated, a driver will receive an in-app notice of the change. If the driver is out of the application, they will receive a push notification notifying them of the change.
 - After closing the notice, the map shows the new location and the GOOGLE MAPS TURN BY TURN button will provide turn by turn directions to the new location.
+
+Dauber Driver Mobile View
+----
+
+<img alt="Mobile" src="https://dauberpublic.blob.core.windows.net/wiki/edit-location/report.jpg" height="400" />
+
+- If a driver arrives at the customer's site before an edit change, the old site will be reported.
