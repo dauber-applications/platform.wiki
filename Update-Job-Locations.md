@@ -39,3 +39,5 @@ Dauber Driver Mobile View
 <img alt="Mobile" src="https://dauberpublic.blob.core.windows.net/wiki/edit-location/report.jpg" height="400" />
 
 - If a driver arrives at the customer's site before an edit change, the old site will be reported.
+
+*Drivers must be updated to at last mobile app version 1.10.65 to see these notices*
