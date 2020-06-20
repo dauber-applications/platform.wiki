@@ -1,5 +1,3 @@
-This is an preview of an unreleased feature.
-
 When can I update the locations?
 ----
 - You can edit a location at any time. Drivers already en-route to pickup or drop-off will automatically be notified to re-route to the new pickup or drop-off destination.
